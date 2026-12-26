@@ -1,10 +1,12 @@
-# Large Langauge Model 
-### A python large language model that you can run on your computer. It trains itself using Keras and saves its own training data from which it can resume from. 
+# Local Keras Language Model
 
-## To Install program and dependencies: 
+An early Python + Keras text-generation experiment (`llm.py`) that trains locally and saves training state so runs can be resumed.
 
-`git clone https://github.com/aaravzer/LargeLangaugeModel/ && cd LargeLanguageModel && python3 -m pip -r install requirements.txt`
+## Run locally
 
-## To Run
+```bash
+pip install -r requirements.txt
+python llm.py
+```
 
-`python3 llm.py`
+> Archived early ML project (2022).
